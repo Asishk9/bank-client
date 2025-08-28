@@ -1,0 +1,1216 @@
+:root {
+  --primary-dark: #0a3d62;
+  --primary-medium: #0c4a7a;
+  --primary-light: #0e5a8a;
+  --gold: #ffd700;
+  --gold-light: #ffecb3;
+  --text-light: #f8f9fa;
+  --text-gray: #dee2e6;
+}
+
+/* ===== Navbar Styles ===== */
+.bg-banking-gradient {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-medium) 100%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.custom-navbar {
+  padding: 0.5rem 0;
+}
+
+.navbar-brand {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: translateX(-3px);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.bank-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.bank-suffix {
+  font-size: 0.8rem;
+  color: var(--gold-light);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.nav-link {
+  color: var(--text-gray) !important;
+  font-weight: 500;
+  padding: 0.75rem 1rem !important;
+  margin: 0 0.25rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link:hover {
+  color: var(--gold) !important;
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  color: var(--gold) !important;
+  font-weight: 600;
+  background-color: rgba(255, 215, 0, 0.1);
+}
+
+.nav-link.active::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--gold);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.nav-link-logout {
+  color: #ff6b6b !important;
+}
+
+.nav-link-logout:hover {
+  background-color: rgba(220, 53, 69, 0.1) !important;
+}
+
+
+/* ===== Footer Styles ===== */
+.banking-footer {
+  background-color: var(--primary-dark);
+  color: var(--text-light);
+  padding: 3rem 0 1rem;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-brand h5 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--gold);
+}
+
+.footer-brand p {
+  color: var(--text-gray);
+  margin-bottom: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.quick-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.quick-links a {
+  color: var(--text-gray);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quick-links a:hover {
+  color: var(--gold);
+}
+
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: flex-end;
+}
+
+.social-links a {
+  color: var(--text-gray);
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--gold);
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: var(--text-gray);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .footer-content {
+    flex-direction: column;
+  }
+  
+  .quick-links, .social-links {
+    justify-content: center;
+  }
+  
+  .nav-link.active::after {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .quick-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .footer-bottom p {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+
+
+/* ---- DASHBOARD STYLING ---- */
+.dashboard-container {
+  margin-left: 270px;
+  padding: 20px;
+}
+
+.dashboard-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px var(--shadow);
+  margin-bottom: 20px;
+}
+
+.dashboard-card h4 {
+  color: var(--primary-color);
+}
+
+.dashboard-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ---- BUTTONS ---- */
+.btn-primary {
+  background-color: var(--accent-color);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0099cc;
+}
+
+
+/* Login Component Styles */
+
+
+
+.banking-input {
+  border-left: none;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.banking-input:focus {
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 0.25rem rgba(10, 61, 98, 0.1);
+}
+
+.input-group-text {
+  border-right: none;
+  background-color: rgba(10, 61, 98, 0.05) !important;
+  border-color: #dee2e6;
+}
+
+.banking-btn {
+  background-color: var(--primary-dark);
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.banking-btn:hover {
+  background-color: var(--primary-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 61, 98, 0.2);
+}
+
+.banking-btn:disabled {
+  background-color: var(--primary-light);
+  transform: none;
+  box-shadow: none;
+}
+
+.banking-alert {
+  border-radius: 8px;
+  border-left: 4px solid #dc3545;
+  padding: 0.75rem 1rem;
+}
+
+.hover-gold {
+  transition: color 0.3s ease;
+}
+
+.hover-gold:hover {
+  color: var(--gold) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .banking-card {
+    padding: 1.5rem !important;
+  }
+  
+  .banking-card:hover {
+    transform: none;
+    box-shadow: 0 5px 15px rgba(10, 61, 98, 0.1) !important;
+  }
+}
+
+/* Login Header Styles */
+.login-header {
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+.bank-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1;
+}
+
+.bank-tagline {
+  font-size: 0.9rem;
+  color: var(--gold-light);
+  letter-spacing: 0.5px;
+}
+
+.security-badge {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+.security-badge i {
+  color: var(--gold);
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Existing banking styles (from previous components) */
+.bg-primary-gradient {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-medium) 100%);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+
+
+/* Registration Component Styles */
+
+
+.banking-input {
+  border-left: none;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+  border-radius: 8px !important;
+}
+
+.banking-input:focus {
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 0.25rem rgba(10, 61, 98, 0.1);
+}
+
+.input-group-text {
+  border-right: none;
+  background-color: rgba(10, 61, 98, 0.05) !important;
+  border-color: #dee2e6;
+}
+
+.banking-btn {
+  background-color: var(--primary-dark);
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.banking-btn:hover {
+  background-color: var(--primary-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 61, 98, 0.2);
+}
+
+.banking-btn:disabled {
+  background-color: var(--primary-light);
+  transform: none;
+  box-shadow: none;
+}
+
+.banking-alert {
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+
+.banking-alert.alert-success {
+  border-left: 4px solid #198754;
+}
+
+.banking-alert.alert-danger {
+  border-left: 4px solid #dc3545;
+}
+
+.banking-file-input {
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.banking-file-input:focus {
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 0.25rem rgba(10, 61, 98, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banking-card {
+    padding: 1.5rem !important;
+  }
+  
+  .banking-card:hover {
+    transform: none;
+    box-shadow: 0 5px 15px rgba(10, 61, 98, 0.1) !important;
+  }
+  
+  .form-label {
+    font-size: 0.9rem;
+  }
+  
+  .banking-input, .banking-file-input {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Update Password Component Styles */
+.banking-card {
+  background-color: #fff;
+  border: 1px solid rgba(10, 61, 98, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.banking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(10, 61, 98, 0.15) !important;
+}
+
+.banking-input {
+  border-left: none;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+  border-radius: 8px !important;
+}
+
+.banking-input:focus {
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 0.25rem rgba(10, 61, 98, 0.1);
+}
+
+.input-group-text {
+  border-right: none;
+  background-color: rgba(10, 61, 98, 0.05) !important;
+  border-color: #dee2e6;
+}
+
+.banking-btn {
+  background-color: var(--primary-dark);
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.banking-btn:hover {
+  background-color: var(--primary-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 61, 98, 0.2);
+}
+
+.banking-btn:disabled {
+  background-color: var(--primary-light);
+  transform: none;
+  box-shadow: none;
+}
+
+.banking-alert {
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+
+.banking-alert.alert-success {
+  border-left: 4px solid #198754;
+}
+
+.banking-alert.alert-danger {
+  border-left: 4px solid #dc3545;
+}
+
+.hover-gold {
+  transition: color 0.3s ease;
+}
+
+.hover-gold:hover {
+  color: var(--gold) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banking-card {
+    padding: 1.5rem !important;
+  }
+  
+  .banking-card:hover {
+    transform: none;
+    box-shadow: 0 5px 15px rgba(10, 61, 98, 0.1) !important;
+  }
+  
+  .form-label {
+    font-size: 0.9rem;
+  }
+  
+  .banking-input {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Dashboard Component Styles */
+.banking-card {
+  background-color: #fff;
+  border: 1px solid rgba(10, 61, 98, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.banking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(10, 61, 98, 0.15) !important;
+}
+
+.banking-service-card {
+  border: 1px solid rgba(10, 61, 98, 0.1);
+  border-radius: 12px !important;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.banking-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(10, 61, 98, 0.1) !important;
+  border-color: rgba(255, 215, 0, 0.3);
+}
+
+.icon-container {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.banking-service-card:hover .icon-container {
+  transform: scale(1.1);
+}
+
+/* Color variants for services */
+.bg-primary-light {
+  background-color: rgba(13, 110, 253, 0.1) !important;
+}
+
+.bg-success-light {
+  background-color: rgba(25, 135, 84, 0.1) !important;
+}
+
+.bg-warning-light {
+  background-color: rgba(255, 193, 7, 0.1) !important;
+}
+
+.bg-info-light {
+  background-color: rgba(13, 202, 240, 0.1) !important;
+}
+
+.bg-secondary-light {
+  background-color: rgba(108, 117, 125, 0.1) !important;
+}
+
+.bg-dark-light {
+  background-color: rgba(33, 37, 41, 0.1) !important;
+}
+
+.banking-service-card .badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.banking-service-card:hover .badge {
+  background-color: var(--primary-dark) !important;
+  color: white !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banking-service-card {
+    margin-bottom: 1.5rem;
+  }
+  
+  .banking-card {
+    margin-top: 1rem;
+  }
+}
+
+/* View Loans Component Styles */
+.banking-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.banking-table thead th {
+  border: none;
+  padding: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.banking-table tbody td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-top: 1px solid rgba(10, 61, 98, 0.05);
+  border-bottom: 1px solid rgba(10, 61, 98, 0.05);
+  transition: all 0.2s ease;
+}
+
+.banking-table tbody tr:first-child td {
+  border-top: none;
+}
+
+.banking-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.banking-table-row {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.banking-table-row:hover td {
+  background-color: rgba(10, 61, 98, 0.03);
+  transform: translateX(2px);
+}
+
+.status-badge {
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.approved {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: #198754;
+}
+
+.status-badge.pending {
+  background-color: rgba(255, 193, 7, 0.1);
+  color: #ffc107;
+}
+
+.status-badge.rejected {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+.status-badge.closed {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #3c8eaa;
+}
+
+.banking-btn-outline {
+  border: 1px solid var(--primary-dark);
+  color: var(--primary-dark);
+  background-color: transparent;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+  padding: 0.35rem 1rem;
+}
+
+.banking-btn-outline:hover {
+  background-color: var(--primary-dark);
+  color: white;
+}
+
+.banking-alert {
+  border-radius: 8px;
+  border-left: 4px solid #dc3545;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banking-table thead {
+    display: none;
+  }
+  
+  .banking-table tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .banking-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border: none;
+  }
+  
+  .banking-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-right: 1rem;
+  }
+  
+  .banking-table tbody td:last-child {
+    justify-content: flex-end;
+    border-top: 1px dashed rgba(10, 61, 98, 0.1);
+  }
+}
+
+/* View Loan Details Component Styles */
+/* Loan Details Component Styles */
+.loan-detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(10, 61, 98, 0.05);
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.detail-value {
+  color: var(--primary-medium);
+}
+
+.payment-due-item {
+  background-color: rgba(255, 215, 0, 0.05);
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 215, 0, 0.1);
+  height: 100%;
+}
+
+.due-label {
+  font-size: 0.9rem;
+  color: var(--primary-dark);
+  font-weight: 500;
+}
+
+.due-value {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  margin-top: 0.5rem;
+}
+
+.status-badge {
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.approved {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: #198754;
+}
+
+.status-badge.paid {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: #198754;
+}
+
+.status-badge.pending {
+  background-color: rgba(255, 193, 7, 0.1);
+  color: #ffc107;
+}
+
+.status-badge.rejected {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+}
+
+.banking-btn {
+  background-color: var(--primary-dark);
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.banking-btn:hover {
+  background-color: var(--primary-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 61, 98, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .loan-detail-item {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .payment-due-item {
+    margin-bottom: 1rem;
+  }
+  
+  .banking-table thead {
+    display: none;
+  }
+  
+  .banking-table tbody tr {
+    display: block;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .banking-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border: none;
+  }
+  
+  .banking-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-right: 1rem;
+  }
+  
+  .banking-table tbody td:last-child {
+    justify-content: flex-end;
+    border-top: 1px dashed rgba(10, 61, 98, 0.1);
+  }
+}
+
+/*Repayment component styles*/
+/* Repayment Page Styles */
+.repayment-detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  background-color: rgba(10, 61, 98, 0.03);
+  border-radius: 8px;
+  border-left: 3px solid var(--primary-dark);
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.detail-value {
+  color: var(--primary-medium);
+}
+
+.banking-info-list .list-group-item {
+  border: none;
+  padding: 1rem 0;
+  background-color: transparent;
+}
+
+.banking-info-list .list-group-item:not(:last-child) {
+  border-bottom: 1px solid rgba(10, 61, 98, 0.1);
+}
+
+.text-warning-dark {
+  color: #ffc107;
+}
+
+.text-success-dark {
+  color: #198754;
+}
+
+.text-info-dark {
+  color: #0dcaf0;
+}
+
+.text-danger-dark {
+  color: #dc3545;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .repayment-detail-item {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .banking-info-list .list-group-item {
+    padding: 0.75rem 0;
+  }
+  
+  .banking-info-list .list-group-item i {
+    margin-right: 1rem;
+  }
+}
+
+
+/* Banking Card Styles */
+.banking-card {
+  background-color: #fff;
+  border: 1px solid rgba(10, 61, 98, 0.1);
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.banking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(10, 61, 98, 0.15);
+}
+
+/* Table Styles */
+.banking-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.banking-table-header {
+  background-color: rgba(10, 61, 98, 0.05);
+}
+
+.banking-table-header th {
+  padding: 1rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  text-align: left;
+  border-bottom: 2px solid rgba(10, 61, 98, 0.1);
+}
+
+.banking-table-row td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid rgba(10, 61, 98, 0.05);
+  transition: all 0.2s ease;
+}
+
+.banking-table-row:hover td {
+  background-color: rgba(10, 61, 98, 0.03);
+}
+
+/* Account Type Badges */
+.account-type-badge {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.account-type-badge.savings {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: var(--success-dark);
+}
+
+.account-type-badge.current {
+  background-color: rgba(13, 110, 253, 0.1);
+  color: var(--primary-dark);
+}
+
+/* Button Styles */
+.banking-btn {
+  background-color: var(--primary-dark);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.banking-btn:hover {
+  background-color: var(--primary-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 61, 98, 0.2);
+  color: white;
+}
+
+.banking-btn-outline {
+  border: 1px solid var(--primary-dark);
+  color: var(--primary-dark);
+  background-color: transparent;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.banking-btn-outline:hover {
+  background-color: var(--primary-dark);
+  color: white;
+}
+
+.banking-btn-outline-primary {
+  border: 1px solid var(--primary-dark);
+  color: var(--primary-dark);
+}
+
+.banking-btn-outline-success {
+  border: 1px solid var(--success-dark);
+  color: var(--success-dark);
+}
+
+.banking-btn-outline-warning {
+  border: 1px solid var(--warning-dark);
+  color: var(--warning-dark);
+}
+
+.banking-btn-outline-info {
+  border: 1px solid var(--info-dark);
+  color: var(--info-dark);
+}
+
+/* Alert Styles */
+.banking-alert {
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  border-left: 4px solid var(--danger-dark);
+}
+
+/* Empty State Styles */
+.no-accounts-message {
+  background-color: rgba(10, 61, 98, 0.02);
+  border-radius: 8px;
+}
+
+/* Text Colors */
+.text-primary-dark {
+  color: var(--primary-dark);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .banking-table-header {
+    display: none;
+  }
+  
+  .banking-table-row {
+    display: block;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .banking-table-row td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border: none;
+  }
+  
+  .banking-table-row td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-right: 1rem;
+  }
+  
+  .banking-table-row td:last-child {
+    justify-content: center;
+    border-top: 1px dashed rgba(10, 61, 98, 0.1);
+  }
+  
+  .banking-btn-outline {
+    margin: 0.25rem;
+    font-size: 0.8rem;
+  }
+}
+
+.badge.transaction-type-credit {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: var(--success-dark);
+}
+
+.badge.transaction-type-debit {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: var(--danger-dark);
+}
+
+.banking-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.banking-table-header {
+  background-color: rgba(10, 61, 98, 0.05);
+}
+
+.banking-table-header th {
+  padding: 1rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  text-align: left;
+  border-bottom: 2px solid rgba(10, 61, 98, 0.1);
+}
+
+.banking-table-row td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid rgba(10, 61, 98, 0.05);
+  transition: all 0.2s ease;
+}
+
+.banking-table-row:hover td {
+  background-color: rgba(10, 61, 98, 0.03);
+}
+
+/* Transaction Type Badges */
+.badge.transaction-type-credit {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: var(--success-dark);
+}
+
+.badge.transaction-type-debit {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: var(--danger-dark);
+}
+
+
+  /*Transaction Component Styles*/
+  .status-badge {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .status-badge.completed,
+  .status-badge.success,
+  .status-badge.approved {
+    background-color: rgba(25, 135, 84, 0.1);
+    color: #198754;
+  }
+  
+  .status-badge.pending {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: #ffc107;
+  }
+  
+  .status-badge.failed,
+  .status-badge.rejected {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+  }
+  
+  .transaction-type-credit {
+    background-color: rgba(25, 135, 84, 0.1);
+    color: #198754;
+  }
+  
+  .transaction-type-debit {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+  }
+
+ 
